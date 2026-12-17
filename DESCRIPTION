@@ -9,7 +9,7 @@ Authors@R: c(
   )
 Description: An interface to 'spdep' to integrate with 'sf' objects and the 'tidyverse'.
 License: GPL-3
-URL: https://sfdep.josiahparry.com, https://github.com/josiahparry/sfdep
+URL: https://josiahparry.github.io/sfdep/, https://github.com/josiahparry/sfdep
 Suggests: 
     broom,
     dbscan,
@@ -30,12 +30,11 @@ Suggests:
     yaml,
     zoo,
     Kendall,
-    igraph,
+    igraph (>= 1.0.0),
     tidygraph
 Config/testthat/edition: 3
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.2
 Imports: 
     sf,
     cli,
@@ -45,3 +44,4 @@ Imports:
 Depends: 
     R (>= 3.5.0)
 LazyData: true
+Config/roxygen2/version: 8.1.2
